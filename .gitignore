@@ -1,0 +1,38 @@
+# ---- Environment Variables ----
+.env
+*.env
+
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ---- Virtual Environment ----
+venv/
+myenv/
+env/
+.venv/
+.conda/
+
+# ---- IDE Files ----
+.vscode/
+.idea/
+
+# ---- OS Files ----
+.DS_Store
+Thumbs.db
+
+# ---- Build / Dist ----
+build/
+dist/
+*.egg-info/
+
+# ---- Streamlit Cache ----
+.streamlit/
+
+# ---- Logs ----
+*.log
+
+# ---- Temp Files ----
+*.tmp
